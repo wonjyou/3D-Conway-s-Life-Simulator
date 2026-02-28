@@ -1,0 +1,5 @@
+{
+  "name": "Isometric Life Simulator",
+  "description": "A 3D isometric Conway's Game of Life simulator featuring blocky characters and interactive world controls.",
+  "requestFramePermissions": []
+}
