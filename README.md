@@ -2,6 +2,10 @@
 
 Conway's Game of Life rendered in an interactive isometric 3D world built with React, Three.js, and React Three Fiber.
 
+**[▶ Try it live](https://wonjyou.github.io/3D-Conway-s-Life-Simulator/)**
+
+[![Blocky green and teal voxel characters living on an isometric 20 by 20 grid, with the play, shuffle and reset toolbar](screenshot.png)](https://wonjyou.github.io/3D-Conway-s-Life-Simulator/)
+
 ## Features
 
 - **Conway's Game of Life** — classic cellular automaton rules on a 20x20 grid
@@ -28,7 +32,7 @@ Conway's Game of Life rendered in an interactive isometric 3D world built with R
 
 1. Install dependencies:
    ```bash
-   npm install
+   npm install --legacy-peer-deps
    ```
 
 2. Start the dev server:
@@ -37,6 +41,12 @@ Conway's Game of Life rendered in an interactive isometric 3D world built with R
    ```
 
 3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+The `--legacy-peer-deps` flag is needed because `framer-motion-3d` declares older peer dependencies.
+
+## Deploy
+
+Every push to `main` runs `.github/workflows/pages.yml`, which builds the site with Vite and publishes it to GitHub Pages.
 
 ## Controls
 
